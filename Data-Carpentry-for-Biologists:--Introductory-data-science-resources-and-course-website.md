@@ -33,7 +33,7 @@ Data Carpentry for Biologists has being taught as a semester-long course at Utah
 - Send us feedback
 - Contribute course materials
 
-## We're here to help
+## We're Here to Help
 
 - We want you to get involved.
 - We care that it is easy for you.
