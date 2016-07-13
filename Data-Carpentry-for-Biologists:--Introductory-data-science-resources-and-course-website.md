@@ -3,8 +3,8 @@
 > * We emphasize best practices for managing data and programming computers, so these materials can be useful across the sciences and [for self-guided students](http://www.datacarpentry.org/semester-biology/START-for-self-guided-students/).
 > * The [course is organized](http://www.datacarpentry.org/semester-biology/schedule) in an active-learning workshop style that provides directed instructional materials aimed at facilitating the completion of exercises. 
 > * Through these resources we hope to build a community in science around [open-source, well-documented, and highly collaborative](https://github.com/datacarpentry/semester-biology) data management and analysis. 
-> * We encourage you to get involved as a student, instructor, and/or collaborator. 
-> * We are here to help and look forward to your feedback. 
+> * We encourage you to [get involved](#get-involved) as a student, instructor, and/or collaborator. 
+> * [We are here to help](#were-here-to-help) and look forward to your feedback. 
 
 ## What is Data Carpentry for Biologists?
 
