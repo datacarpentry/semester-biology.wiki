@@ -17,25 +17,26 @@ Data Carpentry for Biologists has being taught as a semester-long course at Utah
 ### Open-source Web Design
 
 All of the teaching materials (*except exams and code solutions to exercises*) and web development files are openly available at the [Data Carpentry for Biologists repository on GitHub](https://github.com/datacarpentry/semester-biology). We've documented all of our work to develop the course and keep track of the improvements we would like to make. 
-
 - Are you interested in a copy of the course that you can use and customize? [Follow these steps](http://www.datacarpentry.org/semester-biology/docs/course/course-customization/).
 - Have some ideas about how we can improve the course? [Provide us some feedback](http://www.datacarpentry.org/semester-biology/docs/course/contributing/).
 - Have some relevant teaching materials or exercises that we're missing? [Help us expand our collection](http://www.datacarpentry.org/semester-biology/docs/course/contributing/). 
 
 ## Behind the Scenes
 
-Our course materials and webpage content are simple [Markdown text files](http://daringfireball.net/projects/markdown/basics). Along with the content files, are a handful of supplementary `html` files that are used by the static site generator [Jekyll](http://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/) to render and hosts our website. It happens directly from our [GitHub repository](https://github.com/datacarpentry/semester-biology). The site theme and layouts are easy to access and edit and are integrated with the template engine, [Liquid](https://github.com/Shopify/liquid/wiki), which allows for automated rendering of the site structure once the content is established. That means that everything is ready-to-go for you to [copy and customize the course website](http://www.datacarpentry.org/semester-biology/docs/course/course-customization/). You can customize content entirely on-line at GitHub or jump into web development on your local machine with a little start-up orientation.
+Our course materials and webpage content are simple [Markdown text files](http://daringfireball.net/projects/markdown/basics). Along with the content files are a handful of supplementary `html` files that are used by the static site generator [Jekyll](http://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/) to render and host our website. Hosting happens directly from our [GitHub repository](https://github.com/datacarpentry/semester-biology). The site theme and layouts are easy to access and edit and are integrated with the template engine, [Liquid](https://github.com/Shopify/liquid/wiki), which allows for automated rendering of the site structure once the content is established. That means that everything is ready-to-go for you to [copy and customize the course website](http://www.datacarpentry.org/semester-biology/docs/course/course-customization/). You can customize content entirely on-line at GitHub or jump into web development on your local machine with a little start-up orientation.
 
 ## Get Involved
 
-- Take the course
-- Teach the course
-- Send us feedback
-- Contribute course materials
+We're very excited to make these data science resources available and now we're looking for you to get involved!
+- [I'm ready to take the course](http://www.datacarpentry.org/semester-biology/START-for-self-guided-students/).
+- [I want to teach the course](http://www.datacarpentry.org/semester-biology/docs/course/course-customization/).
+- [I have some feedback](http://www.datacarpentry.org/semester-biology/docs/course/contributing/).
+- [I want to contribute to the project](http://www.datacarpentry.org/semester-biology/docs/course/contributing/).
 
 ## We're Here to Help
 
-- We want you to get involved.
-- We care that it is easy for you.
-- Help for students
-- Documentation for instructors
+We want you to get involved and we care that it is easy for you. We've worked hard to provide documentation and help resources for students and instructors. Students can find all they need to know at our [student start guide](http://www.datacarpentry.org/semester-biology/START-for-self-guided-students/). Instructors have access to [course content and site design documentation](http://www.datacarpentry.org/semester-biology/docs/).
+
+Having trouble finding the information you are looking for? [Open a new issue at GitHub](https://github.com/datacarpentry/semester-biology/issues/new) or [send us an email](mailto:datacarpentrysemester@weecology.org).
+
+### Thanks for visiting!
