@@ -6,17 +6,13 @@
 > * We encourage you to get involved as a student, instructor, and/or collaborator. 
 > * We are here to help and look forward to your feedback. 
 
-## What is Data Carpentry for Biologists
+## What is Data Carpentry for Biologists?
 
 ### Active-learning Teaching Materials
 
-The best lessons are the ones that you learn for yourself through experience. Data Carpentry for Biologists places the responsibility for learning on the students. We engage students in solving computer-based data science problems and provide the resources for an [active-learning](https://en.wikipedia.org/wiki/Active_learning) environment. 
+The best lessons are the ones that you learn for yourself through experience. Data Carpentry for Biologists places the responsibility for learning on the students. We engage students in solving computer-based data science problems and provide the resources for an [active-learning environment](https://en.wikipedia.org/wiki/Active_learning). 
 
-Data Carpentry for Biologists has being taught as a semester-long course at Utah State University and University of Florida. The course is taught in a computer lab as a [flipped classroom](http://www.datacarpentry.org/semester-biology/about/flipped-classes/)
-- Workshop-style -> Flipped Classroom
-    - students read and watch videos before coming to class
-    - spend the bulk of class time working on exercises
-    - teacher briefly demo new concepts and floats to be available for any student questions 
+Data Carpentry for Biologists has being taught as a semester-long course at Utah State University and the University of Florida. The course is taught in a computer lab as a [flipped classroom](http://www.datacarpentry.org/semester-biology/about/flipped-classes/). Students prepare themselves for class using assigned [readings](http://www.datacarpentry.org/semester-biology/readings/) and instructional videos. The bulk of class time is spent working on [assigned exercses](http://www.datacarpentry.org/semester-biology/assignments/). The instructor's primary role is to ensure that students are effectively guided to successful completion of the assignment, which often includes brief intros and demos of important concepts.
 
 ### Open-source Web Design
 
