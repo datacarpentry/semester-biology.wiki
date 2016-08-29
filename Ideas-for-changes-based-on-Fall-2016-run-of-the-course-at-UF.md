@@ -1,0 +1,1 @@
+* Move aggregation from the first week of SQL to the 2nd week to avoid rushing since part of the week is dedicated to introduction to the course, syllabus, etc.
