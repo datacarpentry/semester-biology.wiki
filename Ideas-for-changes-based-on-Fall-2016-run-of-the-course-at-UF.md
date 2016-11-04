@@ -1,1 +1,2 @@
 * Move aggregation from the first week of SQL to the 2nd week to avoid rushing since part of the week is dedicated to introduction to the course, syllabus, etc.
+* Add a new exercise based on https://tree-map.nycgovparks.org/. Raw data at https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/pi5s-9p35?category=Environment&view_name=2015-Street-Tree-Census-Tree-Data. @jackiewtlu on twitter happy to help.
