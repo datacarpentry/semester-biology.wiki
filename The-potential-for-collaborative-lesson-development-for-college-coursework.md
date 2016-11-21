@@ -1,5 +1,3 @@
-# The potential for collaborative lesson development for college coursework
-
 Last week we formally
 announced
 [a semester long Data Carpentry course](https://jabberwocky.weecology.org/2016/11/14/fork-our-course-a-semester-long-data-carpentry-course-for-biologists/) that
