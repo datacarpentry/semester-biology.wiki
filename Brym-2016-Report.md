@@ -35,7 +35,14 @@
 * Update site index pages
     * The index page for `materials/`, `lectures/` and `exercises/` needed to be updated to match the new site structure.
 * Update site formatting for `kramdown`
+    * Headings, code blocks, and table sections needed to be revised to match the `kramdown` site rendering.
 * Update README to match new site structure and documentation
+
+### May
+* Revise site navigation
+   * Site navigation was revised to a hierarchical set of navigation pages to limit the number of top-level navigation links on the sidebar. The second level of link pages are organized in [`nav/`](http://www.datacarpentry.org/semester-biology/nav/). The links are complemented by icons.
+* Revise exercise file structure
+   * The file names and yaml were updated for all of the files in `exercises/`. File names were revised to the form: `Topic-title-language.md`. Numbered titles were replaced with descriptive names. Solutions and follow-up links were also revised to maintain parallel structure.
  
 ## Memorable Comments
 
