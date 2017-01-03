@@ -1,0 +1,24 @@
+## USU Employed
+
+###Jan
+* Expand site documentation 
+   * The documentation for the course was previously located on the [`About` page](http://www.datacarpentry.org/semester-biology/nav/about/). This documentation was reorganized and expanded in [`docs/`](http://www.datacarpentry.org/semester-biology/docs/) to include `course/`, `site/`, and `template/` materials. The goal was to provide ample resources for the navigation and customization of the course by collaborating instructors.
+* Revise home page
+   * The home page and sidebar were reorganized for clarity to distinguish important links for students and instructors.
+* Restructure lecture materials
+   * Lecture materials for the course were decentralized and stored in many places. This project moved all of the materials into [`materials/`](http://www.datacarpentry.org/semester-biology/materials/) and organized the course relevant materials into [`lectures/`](http://www.datacarpentry.org/semester-biology/lectures/). The `lectures/` pages are integrated into the automated `schedule` using the `yaml` tag `title:`.
+* Add Good Style problem
+   * [Link to exercise](http://www.datacarpentry.org/semester-biology/exercises/Good-style-format-the-code-R/)
+* Revise NEON Database problem
+   * [The exercise](http://www.datacarpentry.org/semester-biology/exercises/Neon-neon-database-R/) was revised to include import of the data and a `JOIN` problem.
+
+### Feb
+* Update site configuration
+   * Jekyll and GitHub pages required an update to `_config.yml`. `markdown:` was updated from `rdiscount` to `kramdown`. `highlighter:` was updated from `pigments` to `rouge`.
+* Customize 'Page not found' response
+   * [The 404 page](http://www.datacarpentry.org/semester-biology/404) opens when a url entered within the site is not valid. This page was customized to include useful information to troubleshoot the invalid link/url, to try and navigate to the desired page, or to seek help.
+* Combine Intro to R weeks
+   * The first three weeks of introductory R material were combined into two weeks. The first week covers expressions, variables, and data structures. The second week focuses on data frame manipulation with `dplyr`.
+
+
+## UF Employed
