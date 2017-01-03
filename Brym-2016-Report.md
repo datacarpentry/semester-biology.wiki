@@ -1,6 +1,6 @@
 ## USU Employed
 
-###Jan
+### Jan
 * Expand site documentation 
    * The documentation for the course was previously located on the [`About` page](http://www.datacarpentry.org/semester-biology/nav/about/). This documentation was reorganized and expanded in [`docs/`](http://www.datacarpentry.org/semester-biology/docs/) to include `course/`, `site/`, and `template/` materials. The goal was to provide ample resources for the navigation and customization of the course by collaborating instructors.
 * Revise home page
@@ -22,3 +22,24 @@
 
 
 ## UF Employed
+
+### Mar
+* Restructure schedule page build and organization
+    * The schedule page build organizes `assignments/`, `readings/`, and `lecture/` by `title:`. The restructure replaced a clunky `subtitle:` tag with `element` that refined automation. This move coincided with a reorganization of `title:` to replace a numbering scheme with descriptive names. 
+* Add missing links to home page 
+* Update Figshare and Data Carpentry links
+
+### Apr
+* Update file names
+    * The `element` pages retained file names with numbering that was updated to match the descriptive `title:`.
+* Update site index pages
+    * The index page for `materials/`, `lectures/` and `exercises/` needed to be updated to match the new site structure.
+* Update site formatting for `kramdown`
+* Update README to match new site structure and documentation
+ 
+## Memorable Comments
+
+* "This looks awesome! Great work."
+* "May I just say that nicely delineated PRs and clear commit/PR messages make it really easy to move through reviews quickly. It's really nice tradecraft."
+* "I really like the shift to `element` to generalize the structure."
+* "I don't like the use of bolding inside of sentences. I tend to think that if one needs that sort of thing it's a sign that the text should be more concise instead."
