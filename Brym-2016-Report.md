@@ -25,7 +25,7 @@
 
 ### Mar
 * Restructure schedule page build and organization
-    * The [schedule page](http://www.datacarpentry.org/semester-biology/schedule/) build organizes `assignments/`, `readings/`, and `lecture/` by `title:`. The restructure replaced a clunky `subtitle:` tag with `element` that refined automation. This move coincided with a reorganization of `title:` to replace a numbering scheme with descriptive names. 
+    * The [schedule page](http://www.datacarpentry.org/semester-biology/schedule/) build organizes `assignments/`, `readings/`, and `lectures/` by `title:`. The restructure replaced a clunky `subtitle:` tag with `element:` that refined automation. This move coincided with a reorganization of `title:` to replace a numbering scheme with descriptive names. 
 * Add missing links to home page 
 * Update Figshare and Data Carpentry links
 
@@ -64,10 +64,10 @@
 * Draft "Fork the course" blog post
    * [The blog post](https://jabberwocky.weecology.org/2016/11/14/fork-our-course-a-semester-long-data-carpentry-course-for-biologists/) was drafted to introduce the features of the course that could be useful to new instructors. Further commentary was included to encourage new instructors to customize the course and contribute material back to the project.  
 * Remove lecture notes from exercise list in assignments
-   * Fix for lecture notes with matching `title:` to exercises that were appearing the the assignments page.
+   * The assignments page build was revised to remove lecture notes from the exercises list that were appearing because of a matching `title:` to an exercise.
 * Add individual exercise page link to exercise title in assignments page.
-* Develop `visualization-novice` lesson design and assessment solution for Software Carpentry
-   * The [`visualization-novice` lesson](https://swcarpentry.github.io/visualization-novice/) was a collaborative effort with Greg Wilson to develop a lesson for teaching novice programmers how to choose the best graphic to address their research question and how to generate a publication quality figure using `ggplot2`. Greg uses the reverse instructional design method, which writes new lesson material from a lesson design and a final assessment goal that organize the lesson development.
+* Develop `visualization-novice` lesson design and assessment solution
+   * The [`visualization-novice` lesson](https://swcarpentry.github.io/visualization-novice/) was a collaborative effort with Greg Wilson and Software Carpentry to develop a lesson for teaching novice programmers how to choose the best graphic to address their research question and how to generate a publication quality figure using `ggplot2`. Greg uses the reverse instructional design method, which writes new lesson material from a lesson design and a final assessment goal that organize the lesson development.
 
 ### Aug
 * Add "Working with Spatial Data" assignment
@@ -90,7 +90,7 @@
 * Revise `sql-intro` assignment
    * The `GROUP BY` exercise was removed and the content was added to `COUNT`
 * Revise `dplyr` assignment
-   * The concepts of local and external tables were further described in the lecture notes and more clearly identified in the ["Link to Databases exercise](http://www.datacarpentry.org/semester-biology/exercises/Dplyr-link-to-databases-R/) using `collect()`. Multiple exercises were split in the [`dplyr` assignment](http://www.datacarpentry.org/semester-biology/assignments/r-data/.
+   * The concepts of local and external tables were further described in the lecture notes and more clearly identified in the ["Link to Databases" exercise](http://www.datacarpentry.org/semester-biology/exercises/Dplyr-link-to-databases-R/) using `collect()`. Multiple exercises were split in the [`dplyr` assignment](http://www.datacarpentry.org/semester-biology/assignments/r-data/).
 * Remove numbers from R exercise titles
    * Some numbering of sequential exercises remained in the R exercise titles and was removed in place of descriptive names.
 * Merge "Built-in Functions"
@@ -127,6 +127,12 @@
 * Move and revise version control assignment
    * [The Version Control assignment](http://www.datacarpentry.org/semester-biology/assignments/r-git/) was moved earlier in the semester to week 6 following the intro sequence to R (Intro R, Data, Data Vis). The lecture was revised to parallel the assignment with the houseelf data, so students could follow along in class. The lecture and assignment were further revised to start from a remote repository on GitHub instead of creating an new repository on the local machine. The assignment was also integrated with the class project structure and proposal material.  
 * Fix broken links for "Programming for Biologists"
+
+## Year in Stats
+* Closed Issues: 61
+* Merged Pull Requests: 142
+* Commits: 326 commits 
+* Line edits: 421,290 ++ / 405,228 --
 
 ## Memorable Comments
 
