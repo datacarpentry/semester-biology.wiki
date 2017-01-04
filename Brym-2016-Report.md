@@ -129,10 +129,12 @@
 * Fix broken links for "Programming for Biologists"
 
 ## Year in Stats
-* Closed Issues: 61
-* Merged Pull Requests: 142
-* Commits: 326 commits 
+* Issues: 61
+* Pull Requests: 142
+* Commits: 326 
 * Line edits: 421,290 ++ / 405,228 --
+
+
 
 ## Memorable Comments
 
