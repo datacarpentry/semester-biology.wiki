@@ -119,7 +119,14 @@
 * Add basic loops exercises
    * Students were having trouble with loops. Two new lessons that address basic loops with indexes and loops with vectors were added to the ["Programming Fundamentals 2" assignment](http://www.datacarpentry.org/semester-biology/assignments/r-fundamentals-2/).
 
- 
+### Dec
+* Revise SQL Practice exercise
+   * [The SQL Practice exercise](http://www.datacarpentry.org/semester-biology/exercises/Sql-practice-basic-queries-review-R/) is used to give students a look back at basic SQL a few weeks after the assignment. The exercise tasks and solutions were revised to be sure the desired query and results were clear.
+* Restructure SQL assignments
+   * The sequence of SQL assignments previously organized the materials as basic queries and joins. The assignments were restructured to first focus on tidy data structure and data import followed by all queries. 
+* Move and revise version control assignment
+   * [The Version Control assignment](http://www.datacarpentry.org/semester-biology/assignments/r-git/) was moved earlier in the semester to week 6 following the intro sequence to R (Intro R, Data, Data Vis). The lecture was revised to parallel the assignment with the houseelf data, so students could follow along in class. The lecture and assignment were further revised to start from a remote repository on GitHub instead of creating an new repository on the local machine. The assignment was also integrated with the class project structure and proposal material.  
+* Fix broken links for "Programming for Biologists"
 
 ## Memorable Comments
 
